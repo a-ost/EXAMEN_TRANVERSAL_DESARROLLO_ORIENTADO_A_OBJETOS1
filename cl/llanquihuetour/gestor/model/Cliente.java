@@ -20,10 +20,18 @@ public class Cliente extends Personas {
     public void setFechas(String fechas){this.fechas = fechas;}
 
     @Override
+    public void mostrarResumen() {
+        System.out.println("[Cliente] " + getNombre() + " | RUT: " + getRut() + " | Correo: " + correo + " | Fechas: " + fechas);
+
+
+    }
+
+    @Override
     public String toString() {
-        return "Cliente{" +
+        return "Cliente{" + super.toString() +
                 "correo='" + correo + '\'' +
                 ", fechas='" + fechas + '\'' +
                 '}';
     }
 }
+

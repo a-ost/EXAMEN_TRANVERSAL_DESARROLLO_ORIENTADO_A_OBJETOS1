@@ -41,7 +41,9 @@ public class Personas implements Registrable {
 
     @Override
     public void mostrarResumen() {
-
+        System.out.println("[Persona] " + getNombre() + " | RUT: " + getRut() + " | Telefono: " + telefono + "| Direccion: " + direccion);
     }
 
+
 }
+

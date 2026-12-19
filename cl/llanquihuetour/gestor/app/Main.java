@@ -186,7 +186,7 @@ public class Main {
             String direccion = sc.nextLine();
             System.out.print("Tipo de servicio: ");
             String tipo = sc.nextLine();
-            System.out.print("Precio jornada: ");
+            System.out.print("Precio por jornada: ");
             String precio = sc.nextLine();
 
             Proveedor nuevo = new Proveedor(nombre, rut, telefono, direccion, tipo, precio);

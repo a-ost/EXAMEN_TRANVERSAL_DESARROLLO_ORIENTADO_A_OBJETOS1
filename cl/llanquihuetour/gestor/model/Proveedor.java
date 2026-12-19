@@ -18,8 +18,13 @@ public class Proveedor extends  Personas {
     public void setPrecioJornada(String precioJornada) {this.precioJornada = precioJornada;}
 
     @Override
+    public void mostrarResumen() {
+        System.out.println("[Proveedor] " + getNombre() + " | RUT: " + getRut() + " | Tipo de servicio: " + tipoServicio + "Precio por jornada" + precioJornada);
+        }
+
+    @Override
     public String toString() {
-        return "Proveedor{" +
+        return "Proveedor{" + super.toString() +
                 "tipoServicio='" + tipoServicio + '\'' +
                 ", precioJornada='" + precioJornada + '\'' +
                 '}';
